@@ -1,0 +1,44 @@
+{
+  "name": "ciphora-server",
+  "version": "0.0.1",
+  "description": "Ciphora Server",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "dev": "gulp",
+    "preinstall": "echo 'Skipping preinstall for Windows compatibility'",
+    "start": "pm2 start --attach process.yml && pm2 logs all",
+    "test": "echo TODO"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HR/ciphora-server.git"
+  },
+  "author": {
+    "name": "Habib Rehman",
+    "email": "h@rehman.email",
+    "url": "github.com/HR"
+  },
+  "bugs": {
+    "url": "https://github.com/HR/ciphora-server/issues"
+  },
+  "dependencies": {
+    "ajv": "^7.1.1",
+    "openpgp": "^4.10.10",
+    "pm2": "^6.0.13",
+    "ws": "^7.4.3"
+  },
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-env": "^0.4.0",
+    "gulp-nodemon": "^2.5.0",
+    "nodemon": "^2.0.7"
+  },
+  "optionalDependencies": {
+    "bufferutil": "^4.0.3",
+    "utf-8-validate": "^5.0.4"
+  },
+  "peerDependencies": {
+    "ajv-formats": "^1.5.1"
+  }
+}
